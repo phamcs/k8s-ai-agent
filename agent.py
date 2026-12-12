@@ -24,7 +24,7 @@ def main():
     )
 
     response = ai_client.chat.completions.create(
-        model=os.getenv("AI_MODEL", "gpt-4o-mini"),
+        model=os.getenv("AI_MODEL", "llama-3-2-3b"),
         messages=[
             {"role": "system", "content": "You are a Kubernetes operations assistant. Summarize pod health concisely."},
             {"role": "user", "content": f"Analyze these pod statuses in namespace '{namespace}':\n{summary_input}"}
